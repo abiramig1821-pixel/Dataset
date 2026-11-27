@@ -1,0 +1,61 @@
+LocationID,Location,Country,Category,Visitors,Rating,Season,Year,AvgSpendUSD
+LOC101,Santorini,Greece,Beach,538389,4.6,Spring,2025,962.8
+LOC102,Santorini,Greece,Beach,692417,4.5,Spring,2025,843.61
+LOC103,Cancun,Mexico,Beach,916992,4.6,Spring,2025,2423.44
+LOC104,Phuket,Thailand,Beach,1033408,4.6,Summer,2024,616.9
+LOC105,Banff National Park,Canada,Nature,641369,4.7,Winter,2024,3088.75
+LOC106,Maldives,Maldives,Beach,349191,4.7,Spring,2023,2803.49
+LOC107,Serengeti,Tanzania,Nature,360870,4.9,Autumn,2023,3130.1
+LOC108,Costa Rica Rainforest,Costa Rica,Nature,527419,4.8,Spring,2025,2208.15
+LOC109,Cairo,Egypt,Cultural,372933,4.1,Summer,2025,1192.54
+LOC110,Interlaken,Switzerland,Adventure,634286,4.6,Spring,2023,1322.73
+LOC111,Cairo,Egypt,Cultural,672528,4.2,Summer,2024,1294.14
+LOC112,Queenstown,New Zealand,Adventure,532272,4.6,Summer,2025,1801.88
+LOC113,Paris,France,Cultural,1680070,4.7,Summer,2025,2617.6
+LOC114,Cancun,Mexico,Beach,1341303,4.3,Spring,2024,1148.56
+LOC115,Gold Coast,Australia,Beach,843481,4.5,Autumn,2023,2977.82
+LOC116,Reykjavik,Iceland,Nature,273206,4.7,Summer,2024,2059.56
+LOC117,Paris,France,Cultural,1837603,4.5,Winter,2025,3193.05
+LOC118,Rome,Italy,Cultural,2384990,4.5,Winter,2023,885.09
+LOC119,Banff National Park,Canada,Nature,416613,4.8,Winter,2025,2149.31
+LOC120,Reykjavik,Iceland,Nature,651296,4.9,Autumn,2025,2368.74
+LOC121,Santorini,Greece,Beach,606699,4.5,Autumn,2025,1730.39
+LOC122,Reykjavik,Iceland,Nature,659199,4.8,Spring,2025,3126.91
+LOC123,Banff National Park,Canada,Nature,662942,5.0,Spring,2025,1919.92
+LOC124,Machu Picchu,Peru,Adventure,369396,4.8,Summer,2024,2624.43
+LOC125,Moab,USA,Adventure,619902,4.7,Spring,2025,890.86
+LOC126,Cairo,Egypt,Cultural,360738,4.2,Autumn,2023,2075.13
+LOC127,Queenstown,New Zealand,Adventure,404798,4.8,Spring,2025,3142.76
+LOC128,Barcelona,Spain,Cultural,2133597,4.6,Summer,2023,2029.49
+LOC129,Paris,France,Cultural,2948072,4.6,Winter,2023,2497.82
+LOC130,Machu Picchu,Peru,Adventure,591559,4.8,Autumn,2024,1945.7
+LOC131,Santorini,Greece,Beach,317136,4.6,Summer,2023,2129.6
+LOC132,Cancun,Mexico,Beach,648883,4.6,Summer,2023,753.07
+LOC133,Queenstown,New Zealand,Adventure,187149,4.7,Spring,2024,1324.04
+LOC134,Cusco,Peru,Cultural,388739,4.7,Summer,2025,2894.2
+LOC135,Gold Coast,Australia,Beach,815948,4.6,Winter,2023,1095.07
+LOC136,Santorini,Greece,Beach,694154,4.7,Winter,2024,2845.98
+LOC137,Kyoto,Japan,Cultural,1244358,4.9,Spring,2023,2681.54
+LOC138,Santorini,Greece,Beach,449448,4.7,Summer,2023,964.47
+LOC139,Banff National Park,Canada,Nature,611941,5.0,Autumn,2024,796.0
+LOC140,Barcelona,Spain,Cultural,2117646,4.8,Spring,2023,2773.67
+LOC141,Queenstown,New Zealand,Adventure,363078,4.7,Summer,2023,1155.74
+LOC142,Costa Rica Rainforest,Costa Rica,Nature,617382,4.5,Spring,2023,1615.1
+LOC143,Reykjavik,Iceland,Nature,565214,4.9,Autumn,2024,3188.1
+LOC144,Barcelona,Spain,Cultural,1148244,4.5,Winter,2023,3118.64
+LOC145,Gold Coast,Australia,Beach,648838,4.3,Spring,2025,2118.86
+LOC146,Moab,USA,Adventure,812496,4.5,Summer,2023,1083.14
+LOC147,Serengeti,Tanzania,Nature,243314,4.8,Spring,2025,3048.15
+LOC148,Gold Coast,Australia,Beach,943398,4.3,Summer,2025,813.16
+LOC149,Gold Coast,Australia,Beach,534181,4.6,Autumn,2024,1416.88
+LOC150,Paris,France,Cultural,2408636,4.7,Winter,2023,1788.78
+LOC151,Queenstown,New Zealand,Adventure,475666,4.9,Spring,2024,3189.85
+LOC152,Queenstown,New Zealand,Adventure,289041,4.6,Summer,2025,1507.42
+LOC153,Queenstown,New Zealand,Adventure,299415,4.6,Summer,2024,2767.74
+LOC154,Interlaken,Switzerland,Adventure,608397,4.8,Spring,2025,3022.57
+LOC155,Santorini,Greece,Beach,371035,4.9,Summer,2024,2530.28
+LOC156,Rome,Italy,Cultural,2068420,4.6,Autumn,2024,1491.49
+LOC157,Paris,France,Cultural,2898628,4.8,Winter,2024,732.08
+LOC158,Phuket,Thailand,Beach,457435,4.4,Autumn,2023,940.13
+LOC159,Paris,France,Cultural,1926596,4.6,Summer,2025,1711.99
+LOC160,Bali,Indonesia,Beach,1024586,4.9,Spring,2023,2018.53
